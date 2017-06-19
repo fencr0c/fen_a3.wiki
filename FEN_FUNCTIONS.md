@@ -1,7 +1,8 @@
 # Add Conversation
 
-> > **Function:** fen_fnc_intel_addIntel
-> > **Description:** Allows object to be gathered by player, revealing intelligence.
+**Function:** fen_fnc_intel_addIntel
+
+**Description:** Allows object to be gathered by player, revealing intelligence.
 
 **Parameters:**
 * _this select 0 : (Object) Object
