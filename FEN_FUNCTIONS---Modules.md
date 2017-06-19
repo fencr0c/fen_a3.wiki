@@ -117,9 +117,61 @@
 
 # IED Man
 
-**Description:** Unit will place IED. When triggered 
+**Description:** Unit will place IED. Unit will move to observe location, wait until clear of players and then plant IED.
+Unit will be automatically equipped with backpack and IEDs.
+
+**Position:** IED plant location.
+**Direction:** no effect
+
+**Synchronized:** Unit(s). Multiple units can be synchronized to same module.
+
 # IED Object
+
+**Description:** Object becomes an IED.
+
+**Position:** no effect
+
+**Direction:** no effect
+
+**Synchronized:* Object(s). Multiple objects can be synchronized to same module.
+
 # IED PP
+
+**Description:** BIS vanilla IEDs act as IEDs.
+
+**Position:** no effect
+
+**Direction:** no effect
+
+**Synchronized:** Object(s). Multiple objects can be synchronized to same module.
+
 # Retreat Group
+
+**Description:** Group will retreat based on casualties or proximity.
+
+**Position:** Retreat to position.
+**Direction:** no effect
+
+**Synchronized:** Group leader(s). Multiple units can be synchronized to same module.
+
 # Scramble Crew
+
+**Description:** Vehicle crew will mount vehicle and either fight or flee when enemy detected.
+
+**Position:** no effect
+
+**Direction:** no effect
+
+**Synchronized:** Vehicle(s). Multiple vehicles can be synchronized to same module.
+
+**Notes:** Vehicles crew will be spawned by module.
+
 # Suicide Bomber
+
+**Description:** Unit becomes a suicide bomber, rushing towards nearby players. Unit can be on foot or vehicle.
+
+**Position:** no effect
+
+**Direction:** no effect
+
+**Synchronized:** Unit(s). Multiple units can be synchronized to same module.
