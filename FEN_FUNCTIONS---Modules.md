@@ -37,7 +37,7 @@
 
 **Synchronized:** Group leader(s). Multiple groups can be synchronized to same module.
 
-**Notes*: Position of groups leader determines patrol radius.
+**Notes**: Position of groups leader determines patrol radius.
 
 # Booby Trap Vehicle
 
