@@ -1,14 +1,14 @@
 # Add Conversation
 
-**Function:** fen_fnc_intel_addIntel
-**Description:** Allows object to be gathered by player, revealing intelligence.
+> > **Function:** fen_fnc_intel_addIntel
+> > **Description:** Allows object to be gathered by player, revealing intelligence.
 
 **Parameters:**
 * _this select 0 : (Object) Object
 * _this select 1 : (String) Text
 
 **Usage:**
-[this,"HVT is hidding to the south"] spawn fen_fnc_intel_addIntel;
+`[this,"HVT is hidding to the south"] spawn fen_fnc_intel_addIntel;`
 
 # Add Intel
 # AI Spotter
