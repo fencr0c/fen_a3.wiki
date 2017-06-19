@@ -5,8 +5,8 @@
 **Description:** Allows AI unit to conduct simple conversation. 
 
 **Parameters:**
-* _this select 0 : (Unit) Unit that can be interacted with.
-* _this select 1 : (Array) Array of conversation.
+* (Unit) Unit that can be interacted with.
+* (Array) Array of conversation.
 
 **Usage:**
 `[unit,["HVT is hidding to the south","Go now you may catch them"] spawn fen_fnc_civTalk_addConversation;`
@@ -20,8 +20,8 @@
 **Description:** Adds intel to an object which can be picked up by player.
 
 **Parameters:**
-* _this select 0 : (Object) Thing to be picked up by player.
-* _this select 1 : (String) Details of INTEL.
+* (Object) Thing to be picked up by player.
+* (String) Details of INTEL.
 
 **Usage:**
 `[object,"HVT is hidding towards the south of this position"] spawn fen_fnc_intel_addIntel;`
@@ -29,6 +29,24 @@
 **Module Available:** Yes
 
 # AI Spotter
+
+**Function:** fen_fnc_aiSpotter
+
+**Description:** Turns AI units into FAO, allowing them to engage with nearby crewed artillery.
+
+**Parameters:**
+* (Unit) Unit to act as FAO.
+* (Scalar) Defines maximum range for engaging hostile targets. Default 1000.
+* (Scalar) FAO can use all artillery within this range. Default 5000.
+* (Array) Array of artillery class names FAO can call on for fire. Default ["O_Mortar_01_F"]
+* (Scalar) Delay between fire missions. Default 120.
+* (Scalar) Hostile side. Default west.
+* (Scalar) Percentage change of inaccurate round. Default is 50.
+
+**Usage:**
+[unit,1000,5000,["O_Mortar_01_F"],10,west] spawn fen_fnc_aiSpotter
+
+**Module Available:** Yes
 
 # Air Assault
 
