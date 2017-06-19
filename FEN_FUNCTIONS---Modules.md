@@ -91,10 +91,17 @@
 
 **Direction:** no effect
 
-**Synchronized:** Group leader(s). Multiple group units can be synchronized with same module.
+**Synchronized:** Group leader(s). Multiple group units can be synchronized to same module.
 
 # Group Surrender
 
+**Description:** Units of group will surrender when conditions is met.
+
+**Position:** no effect
+
+**Direction:** no effect
+
+**Synchronized:** Group leader(s). Multiple units can be synchronized to same module.
 
 # Hidden Enemy
 # IED Man
