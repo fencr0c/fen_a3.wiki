@@ -5,9 +5,7 @@
 
 **Direction:** no effect
 
-**Synchronized**: Units.
-
-**Notes:** Multiple units can be synchronized to module if they have same conversation.
+**Synchronized**: Unit(s). Multiple units can be synchronized to same module to yield same conversation.
 
 # Add Intel
 
@@ -74,8 +72,30 @@
 **Synchronized:** Unit(s). Multiple units can be synchronized to same module.
 
 # Group Defend
+
+**Description:** Group will mount nearby static weapons and garrison nearby buildings.
+
+**Position:** no effect
+
+**Direction:** no effect
+
+**Synchronized: Group leader(s). Multiple units can be synchronized to same module.
+
+**Notes:** Radius to search for static weapons and nearby building is from group leaders position.
+
 # Group Static Positions
+
+**Description:** As per Group Defend, but units a played in empty static weapons and nearby buildings.
+
+**Position:** no effect
+
+**Direction:** no effect
+
+**Synchronized:** Group leader(s). Multiple group units can be synchronized with same module.
+
 # Group Surrender
+
+
 # Hidden Enemy
 # IED Man
 # IED Object
