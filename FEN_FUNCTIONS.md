@@ -11,7 +11,7 @@
 **Usage:**
 `[unit,["HVT is hidding to the south","Go now you may catch them"] spawn fen_fnc_civTalk_addConversation;`
 
-**Module Available:** [Yes](https://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS---Modules#add-conversation)
+**Module Available:** [Yes](https://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS Modules#add-conversation)
 
 # Add Intel
 
