@@ -9,7 +9,7 @@
 * _this select 1 : (String) Text
 
 **Usage:**
-`[this,"HVT is hidding to the south"] spawn fen_fnc_intel_addIntel;`
+`[this,"HVT is hidding to the south"] spawn fen_fnc_civTalk_addConversation`
 
 **Module:** Yes
 
