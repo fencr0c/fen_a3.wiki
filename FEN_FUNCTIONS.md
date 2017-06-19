@@ -44,7 +44,7 @@
 * (Scalar) Percentage change of inaccurate round. Default is 50.
 
 **Usage:**
-[unit,1000,5000,["O_Mortar_01_F"],10,west] spawn fen_fnc_aiSpotter
+`[unit,1000,5000,["O_Mortar_01_F"],10,west] spawn fen_fnc_aiSpotter;`
 
 **Module Available:** Yes
 
