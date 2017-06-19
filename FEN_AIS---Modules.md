@@ -25,7 +25,7 @@
 
 **Synchronized**: Group leader(s), multiple group leaders can be synchronized to single module.
 
-#AIS Object
+# AIS Object
 **Description:** Indicates object is controlled by AIS. 
 
 **Position: ** no effect
