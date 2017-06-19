@@ -1,6 +1,6 @@
 # Add Conversation
 
-**Function:** fen_fnc_intel_addIntel
+**Function:** fen_fnc_civTalk_addConversation
 
 **Description:** Allows object to be gathered by player, revealing intelligence.
 
@@ -10,6 +10,8 @@
 
 **Usage:**
 `[this,"HVT is hidding to the south"] spawn fen_fnc_intel_addIntel;`
+
+**Module:**Yes
 
 # Add Intel
 # AI Spotter
