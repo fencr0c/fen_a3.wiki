@@ -28,8 +28,8 @@
 # AIS Object
 **Description:** Indicates object is controlled by AIS. 
 
-**Position: ** no effect
+**Position:** no effect
 
-**Direction: ** no effect
+**Direction:** no effect
 
 **Synchronised:** Objects, multiple objects can be synchronized to single module.
