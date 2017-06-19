@@ -46,7 +46,7 @@
 **Usage:**
 `[unit,1000,5000,["O_Mortar_01_F"],10,west] spawn fen_fnc_aiSpotter;`
 
-**Module Available:** Yes
+**Module Available:** [Yes](http://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS-Modules#ai-spotter)
 
 # Air Assault
 
