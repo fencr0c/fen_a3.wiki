@@ -11,9 +11,22 @@
 **Usage:**
 `[this,"HVT is hidding to the south"] spawn fen_fnc_civTalk_addConversation`
 
-**Module:** Yes
+**Module Available:** Yes
 
 # Add Intel
+
+**Function:**
+
+**Description:**
+
+**Parameters:**
+* _this select 0;
+
+**Usage:**
+
+**Module Available:** 
+
+
 # AI Spotter
 # Air Assault
 # Air Resupply (WIP)
