@@ -17,7 +17,9 @@
 
 **Synchronized:** Objects. Multiple objects can be synchronized to module to yield same intel.
 
-# Air Resupply (WIP)
+# Air Resupply 
+
+Not released, currently WIP.
 
 **Descriptions:** Para drop supplies.
 
