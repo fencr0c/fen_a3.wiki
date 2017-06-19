@@ -50,6 +50,28 @@
 
 # Air Assault
 
+**Function:** fen_fnc_airAssault
+
+**Description:**  Insert AI group by helicopter
+
+**Parameters:**
+* (Side) Side for units being inserted. Default is east.
+* (String) Transport helicopter class name.
+* (Array) spawn in position for transport helicopter.
+* (Array) array of infantry classes in assault group.
+* (Array) spawn in position for assault group.
+* (Array) landing position.
+* (Array) spawn out position for transport helicopter.
+* (Array) inbound waypoint positions.
+* (Array) outbound waypoint positions.
+* (String) script to call once assault group disembark. Group is passes as parameter.
+* (String) Owned by string
+
+**Usage**
+`[east,"helicopter",[1000,1000],["solder1","soldier2"],[1050,1050],[3000,3000],[1000,1000],[[1500,1000],[2000,1000]],[[2000,1000],[1500,1000]],"myfolder\myscript.sqf",] spawn fen_fnc_airAssault;`
+
+**Module Available:** No
+
 # Air Resupply (WIP)
 
 # Artillery FX
