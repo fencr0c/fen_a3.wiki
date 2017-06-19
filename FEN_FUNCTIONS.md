@@ -13,6 +13,11 @@
 
 **Module Available:** [Yes](http://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS-Modules#add-conversation)
 
+# Add Intel
+
+**Function:** fen_fnc_intel_addIntel
+
+**Description:** Adds Intel to object which can be gathered by player.
 
 **Parameters:**
 * (Object) Thing to be picked up by player.
@@ -21,7 +26,7 @@
 **Usage:**
 `[object,"HVT is hidding towards the south of this position"] spawn fen_fnc_intel_addIntel;`
 
-**Module Available:** Yes
+**Module Available:** [Yes](http://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS-Modules#add-intel)
 
 # AI Spotter
 
