@@ -90,7 +90,7 @@
 * (String) Class name of parachute. Default "B_Parachute_02_F".
 
 **Usage:**
-[west,"B_T_VTOL_01_vehicle_F",["Box_NATO_AmmoVeh_F"],[1000,1000,0],[[1000,1500,0],[1000,2000,0],[1000,2500,0],[1000,1000,0]],2,trg_drop,150,"B_Parachute_02_F"] spawn fen_fnc_airResupply.
+`[west,"B_T_VTOL_01_vehicle_F",["Box_NATO_AmmoVeh_F"],[1000,1000,0],[[1000,1500,0],[1000,2000,0],[1000,2500,0],[1000,1000,0]],2,trg_drop,150,"B_Parachute_02_F"] spawn fen_fnc_airResupply.`
 
 **Module Available:** [Yes](http://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS-Modules#air-resupply)
 
