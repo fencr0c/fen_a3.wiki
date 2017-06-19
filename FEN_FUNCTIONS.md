@@ -2,14 +2,15 @@
 
 **Function:** fen_fnc_civTalk_addConversation
 
-**Description:** Allows AI unit to conduct simple conversation. 
+**Description:** Allows civilian unit to talk to player. (Doesn't have to be a civilian).
+Conversations are recorded on the map diary, in the conversation subject heading, along with location, name of civilian and map grid. 
 
 **Parameters:**
-* (Unit) Unit that can be interacted with.
-* (Array) Array of conversation.
+* _this select 0 : (Object) unit
+* _this select 1 : (Array) conversation
 
 **Usage:**
-`[unit,["HVT is hidding to the south","Go now you may catch them"] spawn fen_fnc_civTalk_addConversation;`
+`[_unit,["Hello","There where soldiers here yesterday","They went north"]] call fen_fnc_civTalk_addConversation`
 
 **Module Available:** [Yes](http://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS-Modules#add-conversation)
 
@@ -17,11 +18,11 @@
 
 **Function:** fen_fnc_intel_addIntel
 
-**Description:** Adds Intel to object which can be gathered by player.
+**Description:** Allows inteligence to be gathered from an object e.g. documents, photos etc.
 
 **Parameters:**
-* (Object) Thing to be picked up by player.
-* (String) Details of INTEL.
+* _this select 0 : (Object) object
+* _this select 1 : (String) text
 
 **Usage:**
 `[object,"HVT is hidding towards the south of this position"] spawn fen_fnc_intel_addIntel;`
@@ -32,7 +33,7 @@
 
 **Function:** fen_fnc_aiSpotter
 
-**Description:** Turns AI units into FAO, allowing them to engage with nearby crewed artillery.
+**Description:** Gives an AI unit the ability to use nearby artillery to engage targets
 
 **Parameters:**
 * (Unit) Unit to act as FAO.
@@ -119,9 +120,55 @@ _**(WIP)**_
 
 # Artillery Line
 
+**Function:** fen_fnc_artilleryLine
+
+**Description:** Spawns a line of artillery shells.
+
+**Parameters:** 
+* (Array) Position for first shell.
+* (Scalar) Azimuth of line. Default 0.
+* (Scalar) Number of shells. Default 5.
+* (Scalar) Spacing between shells. Default 10.
+* (Scalar) Delay between shells. Default 1.
+* (String) Class name for shells. Default "Sh_82mm_AMOS".
+
+**Usage:**
+`[[1000,1000],0,5,10,1,"Sh_82mm_AMOS"] spawn fen_fnc_artilleryLine;`
+
+**Module Available:** No
+
 # Building Patrol
 
+**Function:** fen_fnc_bldPatrol
+
+**Description:** Units of the group will act independently and patrol from one building position to another.
+If there are not enter-able buildings in patrol range, nothing will happen.
+
+**Parameters:**
+* (Group) Group to patrol.
+* (Scalar) Patrol range measured from group leader. Default is 300.
+* (Array) building classes to exclude.
+
+**Usage:**
+`[_group,300] spawn fen_fnc_bldPatrol;`
+
+**Module Available:** [Yes](http://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS-Modules#building-patrol)
+
 # Booby Trap Vehicle
+
+**Function:** fen_fnc_boobyTrapVeh
+
+**Description:** Booby traps a vehicle or static weapon. Triggered when unit of specified side mounts vehicle or static weapon.
+
+**Parameters:**
+* (Object) object to boobytrap
+* (Text) explosion class, default is "Sh_82mm_AMOS"
+* (Array) min/max delay from trigger to explosion, default is [0,10]
+* (Side) side that will trigger IED, default is west
+
+
+
+
 
 # Civilian Area
 
