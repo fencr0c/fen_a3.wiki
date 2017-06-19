@@ -98,6 +98,25 @@ _**(WIP)**_
 
 # Artillery FX
 
+**Function:** fen_fnc_artilleryFX
+
+**Description:** Spawns artillery shells around position which can be made non-lethal to players.
+
+**Parameters:**
+* (Array) Center position artillery.
+* (Scalar) Minimum distance from center shells will land. Default 0.
+* (Scalar) Maximum distance from center shells will land. Default 300.
+* (String) Shell class name. Default "Sh_82mm_AMOS".
+* (Scalar) Closest shells will land to player. Default 75.
+* (Scalar) Frequency of fire missions. Default 60.
+* (Scalar) Number of shells per fire mission. Default 5.
+* (Scalar) Number of fire missions. Default 10.
+
+**Usage:**
+`[[1000,1000],0,300,"Sh_82mm_AMOS",75,60,5,10] spawn fen_fnc_artilleryFX;`
+
+**Module Available:** No
+
 # Artillery Line
 
 # Building Patrol
