@@ -17,6 +17,24 @@
 
 **Synchronized:** Objects. Multiple objects can be synchronized to module to yield same intel.
 
+# Air Resupply (WIP)
+
+**Descriptions:** Para drop supplies.
+
+**Position:** no effect
+
+**Direction:** no effect
+
+**Synchronised:** Transport aircraft and Trigger.
+
+**Notes:**
+1. Place down transport aircraft with crew.
+2. Place down things to transport and sync to transport aircraft.
+3. Assign waypoints to plane, inbound to DZ and outbound.
+4. Place trigger that will activate drop.
+5. Sync transport aircraft and trigger to module.
+6. In module specify WP number drop starts at.
+
 # AI Spotter
 
 **Description:** Allows AI unit to act as an FAO engaging enemy with nearby crew artillery.
