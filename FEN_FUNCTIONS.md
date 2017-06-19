@@ -11,13 +11,8 @@
 **Usage:**
 `[unit,["HVT is hidding to the south","Go now you may catch them"] spawn fen_fnc_civTalk_addConversation;`
 
-**Module Available:** [Yes](https://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS Modules#add-conversation)
+**Module Available:** [Yes](https://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS-Modules#add-conversation)
 
-# Add Intel
-
-**Function:** fen_fnc_intel_addIntel
-
-**Description:** Adds intel to an object which can be picked up by player.
 
 **Parameters:**
 * (Object) Thing to be picked up by player.
