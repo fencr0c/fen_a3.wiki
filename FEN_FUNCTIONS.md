@@ -11,7 +11,7 @@
 **Usage:**
 `[this,"HVT is hidding to the south"] spawn fen_fnc_intel_addIntel;`
 
-**Module:**Yes
+**Module:** Yes
 
 # Add Intel
 # AI Spotter
