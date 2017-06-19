@@ -7,6 +7,8 @@
 
 **Synchronized**: nothing
 
+**Notes:** Only one AIS Auto Start module is required per mission.
+
 # AIS Location
 **Description:** Defines AIS location.
 
