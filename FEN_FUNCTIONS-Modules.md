@@ -19,7 +19,7 @@
 
 # Air Resupply 
 
-Not released, currently WIP.
+_**WIP**_
 
 **Descriptions:** Para drop supplies.
 
