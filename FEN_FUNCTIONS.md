@@ -2,34 +2,42 @@
 
 **Function:** fen_fnc_civTalk_addConversation
 
-**Description:** Allows object to be gathered by player, revealing intelligence.
+**Description:** Allows AI unit to conduct simple conversation. 
 
 **Parameters:**
-* _this select 0 : (Object) Object
-* _this select 1 : (String) Text
+* _this select 0 : (Unit) Unit that can be interacted with.
+* _this select 1 : (Array) Array of conversation.
 
 **Usage:**
-`[this,"HVT is hidding to the south"] spawn fen_fnc_civTalk_addConversation`
+`[unit,["HVT is hidding to the south","Go now you may catch them"] spawn fen_fnc_civTalk_addConversation;`
 
 **Module Available:** Yes
 
 # Add Intel
 
-**Function:**
+**Function:** fen_fnc_intel_addIntel
 
-**Description:**
+**Description:** Adds intel to an object which can be picked up by player.
 
 **Parameters:**
-* _this select 0;
+* _this select 0 : (Object) Thing to be picked up by player.
+* _this select 1 : (String) Details of INTEL.
 
 **Usage:**
+`[object,"HVT is hidding towards the south of this position"] spawn fen_fnc_intel_addIntel;`
 
 **Module Available:** 
 
 # AI Spotter
 
 **Usage:**
-`[this,"HVT is hidding to the south"] spawn fen_fnc_civTalk_addConversation`
+
+**Function:** fen_fnc_intel_addIntel
+
+**Description:** Adds intel to an object which can be picked up by player.
+
+**Parameters:**
+* _this select 0 : (Object) Thing to be picked up by player
 
 **Module Available:** Yes
 
