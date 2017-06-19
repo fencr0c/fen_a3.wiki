@@ -104,7 +104,20 @@
 **Synchronized:** Group leader(s). Multiple units can be synchronized to same module.
 
 # Hidden Enemy
+
+**Description:** Group will wander around as if civilians. On sighting player they will arm at nearby weapons caches and become hostile.
+
+**Direction:** no effect
+
+**Position:** no effect
+
+**Synchronized:** Group leader(s). Multiple units can be synchronized to same module.
+
+**Notes:** Group leader(s) position is used to determine wander radius.
+
 # IED Man
+
+**Description:** Unit will place IED. When triggered 
 # IED Object
 # IED PP
 # Retreat Group
