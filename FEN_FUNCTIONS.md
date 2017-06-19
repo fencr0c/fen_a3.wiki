@@ -74,6 +74,26 @@
 
 # Air Resupply (WIP)
 
+**Function:** fen_fnc_airResupply
+
+**Description:** Allows supplies to be dropped from aircraft.
+
+**Parameters:**
+* (Side) Side of transport aircraft. Default west.
+* (String) Class name of transport aircraft. Default "B_T_VTOL_01_vehicle_F".
+* (Array) Array of class names to be dropped. Default ["Box_NATO_AmmoVeh_F"].
+* (Array) Start position of transport aircraft. Default [0,0,0].
+* (Array) Array of way point positions.
+* (Array) Drop way point number. Drop will commence at this way point. Default 0.
+* (Object) Name of trigger that will start resupply.
+* (Scalar) Flying height for transport aircraft. Default 150.
+* (String) Class name of parachute. Default "B_Parachute_02_F".
+
+**Usage:**
+[west,"B_T_VTOL_01_vehicle_F",["Box_NATO_AmmoVeh_F"],[1000,1000,0],[[1000,1500,0],[1000,2000,0],[1000,2500,0],[1000,1000,0]],2,trg_drop,150,"B_Parachute_02_F"] spawn fen_fnc_airResupply.
+
+**Module Available:** [Yes](http://github.com/fencr0c/fen_a3/wiki/FEN_FUNCTIONS-Modules#air-resupply)
+
 # Artillery FX
 
 # Artillery Line
