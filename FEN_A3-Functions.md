@@ -72,4 +72,58 @@ _**WIP**_
 
 **Module Available:** Yes
 
-## 
+## Artillery FX
+
+**Function:** fen_fnc_artilleryFX
+
+**Description:** Spawns artillery in area around a position. Safe distance can be used to make artillery non-lethal.
+
+**Parameters:**  
+(Array) position.
+(Scalar) minimum distance from position to spawn artillery. Default 0.  
+(Scalar) maximum distance from position to spawn artillery. Default 300.  
+(String) shell class name. Default "Sh_82mm_AMOS".  
+(Scalar) closest a shell will land to player or AI unit. Default 75.  
+(Scalar) fire mission frequency. Default 60.  
+(Scalar) number of shells per fire mission. Default 5.  
+(Scalar) number of times function will run. Default 10.
+
+**Usage:**  
+`[[1000,1000],0,300,"Sh_82mm_AMOS",75,60,5,10] spawn fen_fnc_artilleryFX;`
+
+**Module Available:** Yes
+
+## Artillery Line
+
+**Function:** fen_fnc_artilleryLine
+
+**Description:** Spawns a line of artillery shells.
+
+**Parameters**   
+(Array) start position for first shell.
+(Scalar) azimuth for line. Default 0.
+(Scalar) number of shells to spawn.
+(Scalar) distance between shells. Default 10.
+(Scalar) delay between shells. Default is 1.
+(String) shell class name. Default "Sh_82mm_AMOS".
+
+**Usage:**  
+`[[1000,1000],0,5,10,1,"Sh_82mm_AMOS"] spawn fen_fnc_artilleryLine;`
+
+**Module Available:** Yes
+
+## Building Patrol
+
+**Function:** fen_fnc_bldPatrol
+
+**Description:** Units of group will independently patrol from one building position to another.
+
+**Parameters**  
+(Group) group to patrol.  
+(Scalar) patrol range. Default 300.  
+(Array) array of building classes to exclude from patrol. Default [].  
+
+**Usage:**  
+`[_group,300] spawn fen_fnc_bldPatrol;`
+
+**Module Available:** Yes
