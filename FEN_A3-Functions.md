@@ -144,3 +144,26 @@ _**WIP**_
 `[object,"Sh_82mm_AMOS",[0,10],west] spawn fen_fnc_boobyTrapVeh;`
 
 **Module Available:** Yes
+
+## Civilian Area
+
+**Function:** fen_fnc_civilianArea
+
+**Description:** Spawns civilians to wander around an area. If buildings are within the area, these will be visited. Civilian units will automatically spawn and despawn based on players proximity. Random conversations can be added to civilians. Use FPS limit to stop function spawning units that would cause server to slow down.
+
+**Parameters:**  
+(Array) center of area to wander.  
+(Scalar) distance from center to wander. Default 300.
+(Scalar) maximum number of civilian units. Default 10.
+(Array) array of sides causing civilians to spawn. Default is [west].
+(Scalar) activation range. Default is 1500.
+(Array/String) array of civilian class names to spawn or faction. Default CIV_F.
+(Scalar) FPS limit. Default is 20.
+(Array) array of random assigned conversations. Default [].
+(Array) array of building classes to exclude. Default [].
+
+**Usage:**  
+`[[1000,1000],300,10,[west],1500,"CIV_F",10,[["Hello","I see your a soldier"],["Go away","I dont want to speak to you"]]] spawn fen_fnc_civilianArea;`
+
+**Module Available:** Yes
+
