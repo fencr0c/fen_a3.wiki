@@ -317,8 +317,8 @@ _**WIP**_
 (Array) array defining minimum/maximum proximity for triggering IED. Default [1,10].  
 (Array) array defining minimum/maximum delay from trigger to explosion. Default [0,5].  
 
-**Usage:**
-["WEST",[0,10],[0,5]] spawn fen_fnc_iedPP
+**Usage:**  
+`["WEST",[0,10],[0,5]] spawn fen_fnc_iedPP;`
 
 **Module Available:** Yes
 
