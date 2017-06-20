@@ -389,7 +389,7 @@ Retreat can be triggered by causalities taken and/or proximity of enemy.
 **Description:** Turns a civilian unit into a suicide bomber. Bomber can be on foot or in vehicle. Bomber can be assigned way points. When player is detected bomber will move towards them and boom.
 
 **Parameters:**  
-(Object) civilian unit.
+(Object) civilian unit.  
 (Boolean) bomb jacket. Default false.
 
 **Usage:**  
