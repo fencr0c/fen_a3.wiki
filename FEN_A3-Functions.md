@@ -274,7 +274,7 @@ _**WIP**_
 
 **Function:** fen_fnc_iedMan
 
-**Description:** AI unit will place IED's at a specified location. The unit will be equipped with a backpack and a number of IED's.The unit will first move to a position to observe planting area, and if clear move in and plant all IED's in there inventory. Using ACE interaction the unit can be stopped and the function will detect if the IED's have been removed.
+**Description:** AI unit will place IED's at a specified location. The unit will be equipped with a backpack and a number of IED's.The unit will first move to a position to observe planting area, and if clear move in and plant all IED's in there inventory. Using ACE interaction the unit can be stopped and the function will detect if the IED's have been removed. Unit should only be equipped with BIS vanilla IED's.
 
 **Parameters:**  
 (Object) unit placing IED's.  
@@ -286,3 +286,39 @@ _**WIP**_
 `[_unit,[1000,1000],["IEDLandBig_F","IEDLandBig_F"]] spawn fen_fnc_iedMan;`
 
 **Module Available:** Yes
+
+## IED Object
+
+**Function:** fen_fnc_iedObject
+
+**Description:** Turns any object into a proximity based IED.
+
+**Parameters:**  
+(Object) object.  
+(Boolean) delete object after explosion. Default false.  
+(String) explosion class name. Default "M_NLAW_AT_F".  
+(Array) array defining minimum/maximum proximity for triggering IED. Default [1,8].  
+(Array) array defining minimum/maximum delay from trigger to explosion. Default [0,5].  
+(Side) side that will trigger IED. Default west.  
+
+**Usage:**  
+`[_object,true,"M_NLAW_AT_F",[1,8],[0,5],west] spawn fen_fnc_iedObject;`
+
+**Module Available:** Yes
+
+## IED PP
+
+**Function:** fen_fnc_iedPP
+
+**Description:** Turns all BIS IED objects place in editor into proximity based IED's.
+
+**Parameters:**  
+(String) side triggering IED. Default is "WEST".
+(Array) array defining minimum/maximum proximity for triggering IED. Default [1,10].  
+(Array) array defining minimum/maximum delay from trigger to explosion. Default [0,5].  
+
+**Usage:**
+["WEST",[0,10],[0,5]] spawn fen_fnc_iedPP
+
+**Module Available:** Yes
+
