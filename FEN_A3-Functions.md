@@ -127,3 +127,20 @@ _**WIP**_
 `[_group,300] spawn fen_fnc_bldPatrol;`
 
 **Module Available:** Yes
+
+## Booby Trap Vehicle
+
+**Function:** fen_fnc_boobyTrapVeh
+
+**Description:** Booby traps vehicle or static weapon so when mounted by unit of particular side BOOM!.
+
+**Parameters:**  
+(Object) object to be booby trapped.  
+(String) class name for explosion. Default "Sh_82mm_AMOS".  
+(Array) min/max delay from mounting to explosion. Default [0,10].  
+(Side) side that activates booby trap.  
+
+**Usage:**  
+`[object,"Sh_82mm_AMOS",[0,10],west] spawn fen_fnc_boobyTrapVeh;`
+
+**Module Available:** Yes
