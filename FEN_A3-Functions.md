@@ -234,3 +234,55 @@ _**WIP**_
 `[_group,100,[]] spawn fen_fnc_grpStaticPos;`
 
 **Module Available:** Yes
+
+## Group Surrender
+
+**Function:** fen_fnc_grpSurrender
+
+**Description:** Causes group to surrender when specified condition is met.
+
+**Parameters:**  
+(Group) group to surrender.  
+(String) condition to run on surrender (_group can be used in string).  
+(String) command to run on surrender. Default is "".  
+
+**Usage:**  
+`[_group,"{alive _x} count units _group<3","{[_x,['You win','I surrender']] spawn fen_fnc_civTalk_addConversation} forEach units _group"] spawn fen_fnc_grpSurrender;`
+
+**Module Available:** Yes
+
+## Hidden Enemy
+
+**Function:** fen_fnc_hiddenEnemy
+
+**Description:** Group will act as unarmed civilians that will wander around. When they encounter hostile player group will run to nearby weapons cache and switch sides to hostile. Group can be civilians.
+
+**Parameters:**  
+(Group) group.  
+(Array/String) array of equipment to armed with or faction to be armed with random equipment from that faction.  
+(Array) array of class names acting as weapons caches.  
+(Scalar) distance unit will travel to arm from weapons caches.  
+(Scalar) maximum distance units will wander from their initial location.  
+(Scalar) distance from player to trigger arming from weapons caches.  
+
+**Usage:**  
+`[_group,"RDS_RUS",["ACE_AMMO_CRATE"],200,300,100] spawn fen_fnc_hiddenEnemy;`
+
+**Module Available:** Yes
+
+## IED Man
+
+**Function:** fen_fnc_iedMan
+
+**Description:** AI unit will place IED's at a specified location. The unit will be equipped with a backpack and a number of IED's.The unit will first move to a position to observe planting area, and if clear move in and plant all IED's in there inventory. Using ACE interaction the unit can be stopped and the function will detect if the IED's have been removed.
+
+**Parameters:**  
+(Object) unit placing IED's.  
+(Array) position to place IED.  
+(Array) array of IED classes to place. Default ["IEDLandBig_F","IEDLandBig_F"].  
+(Array) optional trigger name starting unit.  
+
+**Usage:**  
+`[_unit,[1000,1000],["IEDLandBig_F","IEDLandBig_F"]] spawn fen_fnc_iedMan;`
+
+**Module Available:** Yes
