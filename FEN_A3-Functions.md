@@ -313,7 +313,7 @@ _**WIP**_
 **Description:** Turns all BIS IED objects place in editor into proximity based IED's.
 
 **Parameters:**  
-(String) side triggering IED. Default is "WEST".
+(String) side triggering IED. Default is "WEST".  
 (Array) array defining minimum/maximum proximity for triggering IED. Default [1,10].  
 (Array) array defining minimum/maximum delay from trigger to explosion. Default [0,5].  
 
