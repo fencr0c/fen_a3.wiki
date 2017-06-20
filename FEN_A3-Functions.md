@@ -1,6 +1,8 @@
-# Introduction
+# Functions for the Mission Maker
 
-### Add Conversation
+This section contains details of the function included in FEN_A3. Many of the functions here have EDEN Editor Modules making them easy to use without having to fiddle with code in the init boxes.
+
+## Add Conversation
 
 **Function:** fen_fnc_civTalk_addConversation
 
