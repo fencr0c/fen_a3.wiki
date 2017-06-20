@@ -455,4 +455,34 @@ The counter attacking forces are held as a pool, and topped up each time the num
 
 **Function** fen_fnc_releaseSentries
 
-**Description:** 
+**Description:** Used by fen_fnc_spawnSentries, but can be standalone used to release a group from "disableAI "PATH"" when enemy are within range.
+
+## Return Building Positions
+
+**Function:** fen_fnc_rtnBuildingPos
+
+**Description:** Returns array of buildingPos for all nearby buildings. Optional array of building classes to exclude can be passed.
+
+## Say 3D
+
+**Function:** Runs the say3D command if player is here. Probably better using remoteExec nowadays.
+
+## Spawn Group
+
+**Function:** fen_fnc_spawnGroup
+
+**Description:** Uses the BIS_fnc_spawnGroup function with a few extra bits and pieces.
+
+## Spawn Vehicle
+
+**Function:** fen_fnc_spawnVehicle
+
+**Description:** Uses the BIS_fnc_spawnVehicle function with a few extra bits and the ability to say if vehicle is crewed or empty.
+
+## Vehicle Assault
+
+**Functions:** fen_fnc_vehAssault
+
+**Description:** Same as air assault but in land vehicles Doh!.
+
+
