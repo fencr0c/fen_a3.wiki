@@ -435,8 +435,24 @@ The counter attacking forces are held as a pool, and topped up each time the num
 
 ## Find Clear Location
 
-**Function:** fen_fndClearLoc
+**Function:** fen_fnc_fndClearLoc
 
 **Description:** Returns a location that is clear of objects (buildings, trees, etc) and units of a specified side. Useful when you want to spawn enemy away from players.
 
-##
+## Near Targes
+
+**Function:** fen_fnc_nearTargets
+
+**Description:** Returns array of enemy units near player. This was ripped from BIS function of same name with errors corrected.
+
+## Players In Trigger
+
+**Function:** fen_fnc_playersInTrigger
+
+**Description:** Returns array on players within a trigger.
+
+## Release Sentries
+
+**Function** fen_fnc_releaseSentries
+
+**Description:** 
