@@ -322,3 +322,77 @@ _**WIP**_
 
 **Module Available:** Yes
 
+## Retreat Group
+
+**Function:** fen_fnc_retreatGroup
+
+**Description:** All units in group will retreat to a position. Upon reaching position group will either be despawned or take up defensive positions using fen_fnc_grpDefend.
+Retreat can be triggered by causalities taken and/or proximity of enemy.
+
+**Parameters**  
+(Group) group  
+(Array) proximity array [[side],distance] retreat when units of side are in proximity. Default [[west],300].  
+(Scalar) retreat when this % of causalities sustained. Default 50.  
+(Array) retreat position.  
+(Boolean) delete group on reaching retreat (true) or take up defensive positions (false).  
+
+**Usage:**  
+`[_group,[[west],300],10,[1000,1000],false] spawn fen_fnc_retreatGroup;`
+
+**Module Available:** Yes
+
+## Rolling Barrage
+
+**Function:** fen_fnc_rollingBarrage
+
+**Description:** Spawns a rolling barrage.
+
+**Parameters:**  
+(Array) start location for first shell.  
+(Scalar) direction of barrage.  
+(Scalar) x axis number of shells. Default 10.  
+(Scalar) x axis shell spacing. Default 10.  
+(Scalar) x axis delay between shells. Default 1.  
+(Scalar) y axis number of rows. Default 5.  
+(Scalar) y axis row spacing. Default 5.  
+(Scalar) y axis delay between rows. Default 1.  
+(String) shell class name.  
+
+**Usage:**  
+`[[1000,1000],0,10,5,1,10,10,1,"Sh_82mm_AMOS"] spawn fen_fnc_rollingBarrage;`
+
+**Module Available:** Yes
+
+## Scramble Crew
+
+**Function:** fen_fnc_scrambleCrew
+
+**Description:** Crew of vehicles will start dismounted. Upon detecting enemy they will mount vehicles and either fight or flee.
+
+**Parameters:**  
+(Object) Empty vehicle class.  
+(Side) Side of vehicle. Default East.  
+(Side) Side of enemy. Default West.  
+(Scalar) enemy detection radius. Default 500.  
+(Array) Array of class names to spawn as clutter around vehicles. Default [].  
+(Array) Array of class names to override crew classes. Default [].  
+
+**Usage:**  
+`[_vehicle,east,west,500,true,["box","tyres","barrels"],["soldier1","soldier2"]] spawn fen_fnc_scambleCrew;`
+
+**Module Available:** Yes
+
+## Suicide Bomber
+
+**Function:** fen_fnc_suicideBomber
+
+**Description:** Turns a civilian unit into a suicide bomber. Bomber can be on foot or in vehicle. Bomber can be assigned way points. When player is detected bomber will move towards them and boom.
+
+**Parameters:**  
+(Object) civilian unit.
+(Boolean) bomb jacket. Default false.
+
+**Usage:**  
+`[_unit,true] spawn fen_fnc_suicideBomber;`
+
+**Module Available:** Yes
