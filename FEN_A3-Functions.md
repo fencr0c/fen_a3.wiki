@@ -401,7 +401,7 @@ Retreat can be triggered by causalities taken and/or proximity of enemy.
 
 **Module Available:** Yes
 
-#Functions for the Scripter
+# Functions for the Scripter
 
 The functions in this section are aimed at those that know how to script. As such documentation here limited as each function can be viewed in the in-game function viewer.
 
