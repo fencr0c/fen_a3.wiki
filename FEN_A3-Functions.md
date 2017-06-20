@@ -1,6 +1,6 @@
 # Functions for the Mission Maker
 
-This section contains details of the function included in FEN_A3. Many of the functions here have EDEN Editor Modules making them easy to use without having to fiddle with code in the init boxes.
+This section contains details of the functions included in FEN_A3 add-on. Many of the functions here have EDEN Editor Modules making them easy to use without having to fiddle with code in the init boxes.
 
 ## Add Conversation
 
@@ -400,3 +400,43 @@ Retreat can be triggered by causalities taken and/or proximity of enemy.
 `[_unit,true] spawn fen_fnc_suicideBomber;`
 
 **Module Available:** Yes
+
+#Functions for the Scripter
+
+The functions in this section are aimed at those that know how to script. As such documentation here limited as each function can be viewed in the in-game function viewer.
+
+## Air Assault
+
+**Function:** fen_fnc_airAssault
+
+**Description:** A transport helicopter is spawned with crew, the infantry group is spawned and moved into the helicopter.
+The helicopter follows the inbound way points and lands at the landing location, where the infantry group will disembark.
+Once infantry group is disembarked their script will be execVM'd, the group parameter is passed as a parameter.
+The helicopter will then take off, fly outbound way points to the end location where is will despawn.
+
+## Count Owned Units
+
+**Function:** fen_fnc_cntOwnedUnts
+
+**Description:** Many of the functions in FEN_A3 add a group level variable called "fen_ownedBy". In FEN_AIS the fen_ownedBy will be set to the AIS location name. This function can be used to return the number of units alive for number of owned by values.
+
+## Counter Attack
+
+**Function:** fen_fnc_counterAttack
+
+**Description:** This function generates a balance counter attacking enemy on a specified position.
+The counter attacking forces are held as a pool, and topped up each time the number of attacking forces falls below the desired ratio i.e. OPFOR to BLUFOR.
+
+## Delete Group
+
+**Function:** fen_fnc_dltGroup
+
+**Description:** Immediately delete all units in a group and their vehicles.
+
+## Find Clear Location
+
+**Function:** fen_fndClearLoc
+
+**Description:** Returns a location that is clear of objects (buildings, trees, etc) and units of a specified side. Useful when you want to spawn enemy away from players.
+
+##
