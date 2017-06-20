@@ -59,13 +59,13 @@ _**WIP**_
 **Parameters:**   
 (Side) side of transport aircraft. Default west.  
 (String) transport aircraft class name. Default "B_T_VTOL_01_vehicle_F".  
-(Array) array of class names to drop. Default ["Box_NATO_AmmoVeh_F"].
-(Array) start positions of aircraft. Default [0,0,0].
-(Array) array of WP positions inbound and outbound. 
-(Scalar) way point number to start drop. Default 0.
-(Object) trigger that starts air resupply.
-(Scalar) flying height. Default 150.
-(String) class name for chute. Default "B_Parachute_02_F".
+(Array) array of class names to drop. Default ["Box_NATO_AmmoVeh_F"].  
+(Array) start positions of aircraft. Default [0,0,0].  
+(Array) array of WP positions inbound and outbound.  
+(Scalar) way point number to start drop. Default 0.  
+(Object) trigger that starts air resupply.  
+(Scalar) flying height. Default 150.  
+(String) class name for chute. Default "B_Parachute_02_F".  
 
 **Usage:**  
 `[west,"B_T_VTOL_01_vehicle_F",["Box_NATO_AmmoVeh_F"],[1000,1000,0],[[1000,1500],[1000,2000],[1000,2500],[1000,3000]],2,trg_drop,150,"B_Parachute_02_F"] spawn fen_fnc_airResupply;`
