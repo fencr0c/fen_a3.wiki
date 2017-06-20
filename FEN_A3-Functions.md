@@ -167,3 +167,70 @@ _**WIP**_
 
 **Module Available:** Yes
 
+## Dicker
+
+**Functions:** fen_fnc_dicker
+
+**Description:** AI unit will observe, follow and report players to nearby enemy groups.
+
+**Parameters**  
+(Object) Unit.  
+(Scalar) percentage change of passing on intel. Default is 75.  
+(Array) array of sides that will be updated with intel. Default is [east].  
+(Scalar) range for group intel updates. Default 1000.  
+(Scalar) frequency to check dicker for targets. Default is 10.  
+
+**Usage:**  
+`[_unit,75,[east,resistance],1000,10] spawn fen_fnc_dicker;`
+
+**Module Available:** Yes
+
+## Flares 
+
+**Function:** fen_fnc_flares
+
+**Description:** Generates flares in the sky which float down (ahhh).
+
+**Parameters:**  
+(Array) center position for flares.  
+(Scalar) maximum distance from center flares are generated. Default 300.  
+(Scalar) maximum number of simultaneous flares. Default 10.  
+(Scalar) frequency of flares. Default 30.  
+(Scalar) number of times to run. Default 10.  
+
+**Usage:**  
+`[[1000,1000],300,10,30,10] spawn fen_fnc_flares;`
+
+**Module Available:** No
+
+## Group Defend
+
+**Function:** fen_fnc_grpDefend
+
+**Description:** Group will move to defensive positions if no known enemy. Group will prioritize empty static weapons and then garrison nearby buildings.
+
+**Parameters:**   
+(Group) group to go defensive.
+(Scalar) radius from group leader units will look for static weapons and buildings. Default 100.
+(Array) array of building classes to exclude. Default [].
+
+**Usage:**  
+`[_group,100,[]] spawn fen_fnc_grpDefend;`
+
+**Module Available:** Yes
+
+## Group Static Positions
+
+**Function:** fen_fnc_grpStaticPos
+
+**Description:** Group will be placed into defensive positions. Group will prioritize empty static weapons and then garrison nearby buildings.
+
+**Parameters:**   
+(Group) group to go defensive.
+(Scalar) radius from group leader units will look for static weapons and buildings. Default 100.
+(Array) array of building classes to exclude. Default [].
+
+**Usage:**  
+`[_group,100,[]] spawn fen_fnc_grpStaticPos;`
+
+**Module Available:** Yes
