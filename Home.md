@@ -1,3 +1,8 @@
+![](https://github.com/fencr0c/fen_a3/blob/master/images/fen_a3.png)
+
+
+
+
 # What is FEN_A3?
 FEN_A3 is collection of functions and tools developed over many years of mission making for Bohemia Interactive's ARMA series. 
 
